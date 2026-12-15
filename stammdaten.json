@@ -4,9 +4,9 @@
   "anwendung": "de.cdu-sprockhoevel.sprecherprotokoll",
   "instanz_id": "b2d7d5f6c5214ab3ba4d1d08bbc5283c",
   "repository": "SaskiaNoga/Sprecherprotokoll-Daten",
-  "version": 2,
-  "veroeffentlicht_am": "2026-11-23T21:30:45",
-  "veroeffentlichung_id": "97c9dc5173d2470a8367e7d205f47663",
+  "version": 3,
+  "veroeffentlicht_am": "2026-12-15T01:04:29",
+  "veroeffentlichung_id": "b2dcf69c5cc7401791132def7e2c9f26",
   "daten_sha256": "9d4203db17b4e680c1bcb7e82b58990d3fcafdf016ca69d66d85e5126cbf09c1",
   "daten": {
     "personen": {
@@ -30,13 +30,8 @@
         "skb": false,
         "vorstand": "schatzmeister"
       },
-      "p-962f7548-9937-57d7-91f5-0baddd3fd0d2": {
-        "name": "Dr. Klaus Befelein",
-        "skb": false,
-        "vorstand": ""
-      },
-      "p-fa2d3699-cca5-599e-a209-51ec49b0adf7": {
-        "name": "Luca Golz",
+      "p-cb9cd85e-3b16-5721-b6ae-b9f73c1d0135": {
+        "name": "André Meister",
         "skb": false,
         "vorstand": ""
       },
@@ -45,48 +40,13 @@
         "skb": false,
         "vorstand": ""
       },
-      "p-e0ff7437-f770-5828-ba03-06628e4138de": {
-        "name": "Maik Jesinghaus",
-        "skb": false,
-        "vorstand": ""
-      },
-      "p-fca1e3ea-4361-5a33-8990-947d067a6143": {
-        "name": "Tanja Kaschel",
-        "skb": false,
-        "vorstand": ""
-      },
-      "p-dc63a1d7-6ee6-510e-ad58-93bc5876ace4": {
-        "name": "Gerhard Ligensa",
-        "skb": false,
-        "vorstand": ""
-      },
-      "p-dd18242f-869d-50f0-b00e-c493846b0a9e": {
-        "name": "Sabine Limberg",
-        "skb": false,
-        "vorstand": ""
-      },
-      "p-cb9cd85e-3b16-5721-b6ae-b9f73c1d0135": {
-        "name": "André Meister",
-        "skb": false,
-        "vorstand": ""
-      },
-      "p-8c779b91-31ec-4b8c-b6bd-996bd891e894": {
-        "name": "Sabine Noll",
-        "skb": false,
-        "vorstand": ""
-      },
-      "p-6e9758c7-53c8-54e9-839c-db5c9ca923d1": {
-        "name": "Torsten Schulte",
-        "skb": false,
-        "vorstand": ""
-      },
-      "p-6cf1be3a-54bd-5384-93d7-cb98dfd0c812": {
-        "name": "Gabriele Valentin",
-        "skb": false,
-        "vorstand": ""
-      },
       "p-6968c0fc-0ba0-5b04-871b-e27afe02be1a": {
         "name": "Dr. Christian Waschke",
+        "skb": false,
+        "vorstand": ""
+      },
+      "p-962f7548-9937-57d7-91f5-0baddd3fd0d2": {
+        "name": "Dr. Klaus Befelein",
         "skb": false,
         "vorstand": ""
       },
@@ -95,13 +55,48 @@
         "skb": false,
         "vorstand": ""
       },
-      "p-761b00f8-9646-57ca-ac7f-e69df7d6bfc9": {
-        "name": "Meike Biesenbach",
-        "skb": true,
+      "p-6cf1be3a-54bd-5384-93d7-cb98dfd0c812": {
+        "name": "Gabriele Valentin",
+        "skb": false,
         "vorstand": ""
       },
-      "p-0b0a47e5-833e-56ec-b9ab-8cc3b536115b": {
-        "name": "Ingeborg Gerhard",
+      "p-dc63a1d7-6ee6-510e-ad58-93bc5876ace4": {
+        "name": "Gerhard Ligensa",
+        "skb": false,
+        "vorstand": ""
+      },
+      "p-fa2d3699-cca5-599e-a209-51ec49b0adf7": {
+        "name": "Luca Golz",
+        "skb": false,
+        "vorstand": ""
+      },
+      "p-e0ff7437-f770-5828-ba03-06628e4138de": {
+        "name": "Maik Jesinghaus",
+        "skb": false,
+        "vorstand": ""
+      },
+      "p-dd18242f-869d-50f0-b00e-c493846b0a9e": {
+        "name": "Sabine Limberg",
+        "skb": false,
+        "vorstand": ""
+      },
+      "p-8c779b91-31ec-4b8c-b6bd-996bd891e894": {
+        "name": "Sabine Noll",
+        "skb": false,
+        "vorstand": ""
+      },
+      "p-fca1e3ea-4361-5a33-8990-947d067a6143": {
+        "name": "Tanja Kaschel",
+        "skb": false,
+        "vorstand": ""
+      },
+      "p-6e9758c7-53c8-54e9-839c-db5c9ca923d1": {
+        "name": "Torsten Schulte",
+        "skb": false,
+        "vorstand": ""
+      },
+      "p-85391f05-dd5e-5a69-a339-e9eade4f46d3": {
+        "name": "Barbara Ibing",
         "skb": true,
         "vorstand": ""
       },
@@ -110,13 +105,8 @@
         "skb": true,
         "vorstand": ""
       },
-      "p-85391f05-dd5e-5a69-a339-e9eade4f46d3": {
-        "name": "Barbara Ibing",
-        "skb": true,
-        "vorstand": ""
-      },
-      "p-4ab74137-4f0e-57a4-abb9-6ccc65cf247e": {
-        "name": "Sabine Silvanus",
+      "p-0b0a47e5-833e-56ec-b9ab-8cc3b536115b": {
+        "name": "Ingeborg Gerhard",
         "skb": true,
         "vorstand": ""
       },
@@ -124,13 +114,23 @@
         "name": "Iris Stockbauer",
         "skb": true,
         "vorstand": ""
+      },
+      "p-761b00f8-9646-57ca-ac7f-e69df7d6bfc9": {
+        "name": "Meike Biesenbach",
+        "skb": true,
+        "vorstand": ""
+      },
+      "p-4ab74137-4f0e-57a4-abb9-6ccc65cf247e": {
+        "name": "Sabine Silvanus",
+        "skb": true,
+        "vorstand": ""
       }
     },
     "ausschuesse": {
-      "a-2996927e-9c19-5823-87b4-4059bf8582b9": {
-        "name": "Haupt- und Finanzausschuss",
+      "a-15430719-6a01-5b90-929e-23890f8d374b": {
+        "name": "Ausschuss für Jugendhilfe und Schule",
         "art": "ausschuss",
-        "icon": "finance",
+        "icon": "family",
         "archiviert": false,
         "fruehere_namen": []
       },
@@ -141,31 +141,10 @@
         "archiviert": false,
         "fruehere_namen": []
       },
-      "a-15430719-6a01-5b90-929e-23890f8d374b": {
-        "name": "Ausschuss für Jugendhilfe und Schule",
+      "a-2996927e-9c19-5823-87b4-4059bf8582b9": {
+        "name": "Haupt- und Finanzausschuss",
         "art": "ausschuss",
-        "icon": "family",
-        "archiviert": false,
-        "fruehere_namen": []
-      },
-      "a-36a360c3-9005-5184-83c2-8dcd5313ced2": {
-        "name": "Ausschuss für Umwelt, Klimaschutz, Verkehr, öffentliche Sicherheit und Ordnung",
-        "art": "ausschuss",
-        "icon": "environment",
-        "archiviert": false,
-        "fruehere_namen": []
-      },
-      "a-9e5f3914-25ec-550d-b76a-11441cb58a7e": {
-        "name": "Ausschuss für Kultur, Sport und Freizeit",
-        "art": "ausschuss",
-        "icon": "culture",
-        "archiviert": false,
-        "fruehere_namen": []
-      },
-      "a-58b012e0-bbee-537a-9971-1b7a6539644e": {
-        "name": "Ausschuss für Stadtentwicklung und Denkmalschutz",
-        "art": "ausschuss",
-        "icon": "building",
+        "icon": "finance",
         "archiviert": false,
         "fruehere_namen": []
       },
@@ -176,10 +155,17 @@
         "archiviert": false,
         "fruehere_namen": []
       },
-      "a-e9a8fd24-4918-5219-ae6f-7aedaaf60f93": {
-        "name": "Ausschuss für Anregungen und Beschwerden",
+      "a-36a360c3-9005-5184-83c2-8dcd5313ced2": {
+        "name": "Ausschuss für Umwelt, Klimaschutz, Verkehr, öffentliche Sicherheit und Ordnung",
         "art": "ausschuss",
-        "icon": "dialogue",
+        "icon": "environment",
+        "archiviert": false,
+        "fruehere_namen": []
+      },
+      "a-58b012e0-bbee-537a-9971-1b7a6539644e": {
+        "name": "Ausschuss für Stadtentwicklung und Denkmalschutz",
+        "art": "ausschuss",
+        "icon": "building",
         "archiviert": false,
         "fruehere_namen": []
       },
@@ -190,10 +176,24 @@
         "archiviert": false,
         "fruehere_namen": []
       },
+      "a-9e5f3914-25ec-550d-b76a-11441cb58a7e": {
+        "name": "Ausschuss für Kultur, Sport und Freizeit",
+        "art": "ausschuss",
+        "icon": "culture",
+        "archiviert": false,
+        "fruehere_namen": []
+      },
       "a-d69bcdbc-b8e4-4a1a-96f0-a19366140d2d": {
         "name": "Ausschuss für Hochbau und Gebäudemanagement",
         "art": "ausschuss",
         "icon": "building",
+        "archiviert": false,
+        "fruehere_namen": []
+      },
+      "a-e9a8fd24-4918-5219-ae6f-7aedaaf60f93": {
+        "name": "Ausschuss für Anregungen und Beschwerden",
+        "art": "ausschuss",
+        "icon": "dialogue",
         "archiviert": false,
         "fruehere_namen": []
       },
@@ -721,6 +721,14 @@
     "wurzel": "7fc4ff2619b3910e",
     "signatur": "pauMp2hmqbwhg6tNwfIRnHj2Cl6+J4+xH1sGjJmS9H8rhpYkJQFqK41uZuL1HY8DFjYgexCGier3ISoeKmzeCg=="
   },
+  "erweiterung": 1,
+  "ausschuss_kuerzel": {
+    "a-15430719-6a01-5b90-929e-23890f8d374b": "JHA",
+    "a-232dd533-0100-5927-9f22-f31acf22ccfa": "RPA",
+    "a-2996927e-9c19-5823-87b4-4059bf8582b9": "HFA",
+    "a-9e5f3914-25ec-550d-b76a-11441cb58a7e": "KSF"
+  },
+  "eigentuemer_vorname": "Saskia",
   "kontaktzugang": {
     "art": "sprecherprotokoll-kontaktzugang",
     "format": 1,
@@ -746,8 +754,8 @@
   },
   "kontakte": {
     "kennung": "1c9127ce551d4cd5",
-    "nonce": "rK0PpbsQy9owS5Ue",
-    "chiffrat": "58x4g6+NBSozl/byCU2F19fHv1t6uuYRGT2lq2V0p8q/IDMIDmvb0gJq0oKkC/TyzoPXpkuW9x4KsWn61AvaJ+DEjkSciJtNm4zJOc0elgthBcQStGVBYTYy1jpUOL46YGq4oR1Sy49z+0iSIUjSKlVZ8SHZunKBv3UOTuB0bh3UQ7h642oMC3dxNSjPgZaJ0mcBQ9pzNOsEU/l/1fRyWZnpQaL1XCJEI1FYsu00JxFxZh9SmsEpRQeSTLYI/+K1YFPYwi0KFuqcd+6dW1Nki7e21/K8xN8QQvHUqDHUBV4SFBJBDZWHmJxUAHmSkWl0H2KajH4WnOKt8NZhzPtn9Qh5PxuTWjeIFQm2h0I6K+2cpqdxX1xFZGRDoWL+PMKyVbIXfpfBggYkhkVFBUIMwUOp/e53IVz0GKfo3Mf8rFrN15CpCtAiPbT+9zimj8j8/XtUIOyOqEhUuQQEwjPN3zgm69lysg71Y3DpfmBnhJVx1xvJtJJ6OgAft1iRDpj+gnDas+CftzbPhKtl6wm8ZHoY7GVdt2sPmYtL4nlxbVRUb/8VqSIvbjMvqh0MW3uHa6bijhj3e7iRPdxb+b1Z6Q5kqglYSRDpePLpCdQAQ6CS6+oFyKGmTwy/7Oz8stybnNTyN4eCe63Pc0YMFbFdJIDvcwcjC+dgk9UCA5E7KIvA2VMehBY0kI+cWMudRn9OkTpVNqCc/13T9fdlPgyEW8CH+Z9ToK9p06CoSAQBmjfQNmaAWnJdQzoXM1XGpwI4uMMuDj8mA12oqtL3bYyMi20odMSjmZl/vPh/ShpCAViAuKQajwgyBdftP3FRXNpIEMtLpMZKNqo13Jl3U45kvQca1nUApqdNHmHOfObQ7uThM6U3vJNWMwMmEiIl+SI1glc5f33Nmmnf+MJw3BAqCFcd1P/JhVZQtpRo2+2xWlrktIQN3UzBpzteF7FcITvaLp6ArVpCugoCi8ksRt5e14D8Sf3RtssHH1lcB4zzLLEElp6/eCQGbU+DZLwiuIxCRbv6710pyOB6qTl4JUH/lMYiHDr4KDr9lE+B449F/q2d5UGbTYlQTLqWSKb/2r66rOKiOe71xC2+ghTFavy+d5i9cQDKWS0gV49JWuSywe/8n2FMVCiNvKdG5XJ7GhrnTOFedfpWCu9sNGgF7hkRRS6msJlwOFLb0lItehghvtRqQJS8mv84tkPuPzn3qLmnwX/I9dFndeKARAJUjSv3K0hacN1d3F6ITnkeLrlM0PxCPDyjf6X7Jk2dXxgEZzDGsiNDc9trAw4fGCbsEO/eCpNJvOVBy/SZpOHHyNR/MnCqiR0CpDf8zAxXQ+xK7/i3kFeGVK6H6cWU/mcLFk+rhYRCuWA721XNVe+odB1rFweyvgF60htrdBielMQFQzCuHuZBIpeNpHf/o7EYHkbfG2LYFp5+JvOwTWmm51GTkTudLC6dbIPuwHS2Pxy3cfGF++mAO0597pEjE1kaU8A3Eq8p19o+8DkQ2vaHWxS/0RSt9aU3nCiG1uYIwF2ONV8YVaGBWrgN+Hua1vl5cd1srZuL9l5WRrtyQIo9ZH53WRA8ELeY6ULPhq5/AlQrGudECf7L6uuHz1IDU2pQW27e2g=="
+    "nonce": "Iv2/g1AAqYGq6mNO",
+    "chiffrat": "/Nv5bcfvdJ4USkjAK4iuPt1+U6amOJS1LcUGGIsaHFqxMhrFfZsAN7/pV2Ak0j9iB49+GguYdYkN9QX5KFHLLFxv+XEJklpCgqYoVz3OLm0PohK8a0HHyL9OfWvc4HNNFasyQeB7aquzp5AIp7WrsGiuL7fhFuwvGuwfpdpjsU+1EWjSVjxoycrIvyPao8Qo/9lNFBTcGOilNBXy68NW7YZZ1kvKMU+ArYyacWH3myvMFNMsSDoOdOu+P9dIn8SBO8MPZ4OzRSrj8oEHDOaFxwtFN8nb6XNMZ9liVdAKoam25G+77Itxi/NU/zSgFI5q7eqBU4zdYU1+h6E11kT7Wq4727ILWd+GkJHNAjVkJQttjdmHvSSRzZWjo0d0/uHlXE9/qm2+lXXRGxi7V4SzeLLkS3dKKoEm0LgaY0pXE4qgdvH3mt7H6MAKYZruiY2FknqVSnq3opHvPh6TNwt8mWNCHDDqTu7YwLwXC0jdlHx9NOaVtJAa1g1vRy0//eHZdWXINQ7VBEeS5xfltIHOMIIs26h9mqqzNfjl7jO/Ltiqk1uATk8K+3ZIp/UEI/UottFETscwCSZz5x/P8flz3l0iLeVfVdiycKbXNOSydlRUKpI68a7hlAOZlVDlX8G3cv+jJ52xlptiFO38PvOIHN5Z/BiQV6gpU1KYu51Au+ZtW8UaJEmT91zk153+KfrkYtIVNKiCz6wxSLGfrldxe5O3O8RxhgeAi+z2PNGLF/XefgiRZkqgNZShTtKtCxQVAPLi1CvdrDdl/XTZQICPXugN+cTkjT2jzzxPSU+pRYJT0Qogv9BIpRvNctn7Dj1xLL0HtKcgMI1QHYi5Bx7YoyEuS6nDJ8MtkIJEsdUbB5OO0skJgBrPCgVhnCwi6QSSijcRzk/6Bn9jUIYI0ycPY1EgKMs5PL8PzGUgnDfpV4yrqtNhtOljOlGZ5Wk7wysSSYCBb7XYCvyB9nrJnz+T6KHz6GJ2r5c867dR/aOtpGz2HVz2QvjXqamA/Y4qkUzYN3GmpzVrrihE3YwvyrtnRkSbFyoA5Hi/IeujanFtkcnkOB4aAOWaEkkOay8rcvyV6T+4dfDsodJoC0o+xvfPqPY7MdPO1IKlNSBAm7XbKbqX/Wu3+RsOUtjHmAbusXz9ikp4i8zZjAC+TUrXanQYE4z3ntj7IResTlJjloQ7H97cunP9FY1/PjFM3jB4uBF3CLVjPuyeV+0VLhbEgo9kCn5V9kQrU6eCesIx1dITWMhUOt2G988xD4F+VkoMPZ03s1EYbNm1oG37hBVeKXoJ/ERlGVqGvw7CXRO64CM2bZfJs/vAk+Vv1eRB6QJjJTWMOlIqs7B8SJ4+X5gIaowWW1aAAAW8HF7W7b8CvEp95AOFWk8LC83HkJrcwq7qZmf5jlSlP/osUMx5G9kmjBgXWgKczp8Y+95VAaIqj5QDyIRO4dTYmo3NxrjW+fqePgVmQg66Cpe/aE2TDOVLnxgIsZDz64McL9G5ozYDa1tF8PKJUQsUSV/FY/K4zXLSbcOQ4qnq/7lKtb2FOTJRi+7MsMm2sTVXFJuvAYmOW4U/6mNkuUxbDUxkIxmpGUBv8IBDKv1Z8NOAH5LsP73Za2aOGg=="
   },
-  "signatur": "nrz6Pl2Nt8CuRol58Ivrp40wr0QMlXLxto4xi+xLEYgE/TA7HjK4E0f+Lx7LRaiw+zLAAjXnkBAdSW2LGsRUCw=="
+  "signatur": "lL02j370xHjFATlLWU00qlwTVRuHwXi5kCUWGmB8vAKtLv4stT0MusZWjgXgVJt9aAnLUXBNCitruIsbmf8WDw=="
 }
